@@ -79,7 +79,7 @@ const Hero = () => {
       >
         <div className="noisy absolute inset-0 size-full bg-['/images/noise.png']">
           <h1 className="title md:mt-32 mt-40 text-8xl md:text-[20vw] leading-none font-modern-negra">
-            MOJITO
+            CLARITY
           </h1>
           <img
             src="/images/hero-left-leaf.png"
