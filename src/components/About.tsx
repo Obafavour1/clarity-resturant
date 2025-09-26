@@ -69,7 +69,7 @@ const About = () => {
         </div>
       </div>
 
-      <div className="top-grid grid grid-cols-1 xl:grid-cols-12 gap-5 mb-5 md:px-0">
+      <div className="top-grid grid  md:mt-5 grid-cols-1 xl:grid-cols-12 gap-5 mb-5 md:px-0">
         <div className="md:col-span-3 rounded-3xl overflow-hidden h-72 relative">
           <div className="noisy absolute  inset-0 size-full bg-['/images/noise.png']" />
           <img
